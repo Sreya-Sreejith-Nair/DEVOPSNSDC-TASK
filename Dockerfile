@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . .
 
-RUN C:\"Program Files"\"Common Files"\Oracle\Java\javapath\javac.exe Main.java
+RUN javac Main.java
 
 CMD ["C:\Program Files\Common Files\Oracle\Java\javapath\java.exe", "Main"]
