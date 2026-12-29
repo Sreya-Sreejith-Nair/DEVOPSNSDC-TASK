@@ -6,4 +6,4 @@ COPY . .
 
 RUN C:\Program Files\Common Files\Oracle\Java\javapath\javac.exe Main.java
 
-CMD ["java", "Main"]
+CMD ["C:\Program Files\Common Files\Oracle\Java\javapath\java.exe", "Main"]
